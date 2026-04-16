@@ -1,0 +1,5 @@
+# 主实现 (paillier.py / demo.py / test_paillier.py / paillier_float.py)
+# 仅使用 Python 标准库, 无需任何第三方依赖。
+
+# 下列依赖仅在运行扩展 2 (paillier_phe_demo.py) 时需要:
+phe>=1.5.0
